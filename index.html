@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Calculator</title>
+<link rel="stylesheet" href="Calculator.css">
+</head>
+<body>
+<h1>Sama Osama 23101571</h1>
+<h2>Simple Calculator</h2>
+<input type="number" id="num1" placeholder="Enter first number">
+<select id="operation">
+<option value="add">+</option>
+<option value="sub">-</option>
+<option value="mul">*</option>
+<option value="div">/</option>
+</select>
+<input type="number" id="num2" placeholder="Enter second number">
+<br>
+<button onclick="calculate()">Calculate</button>
+<p id="result"></p>
+<script>
+
+function calculate() {
+
+  let num1 = parseFloat(document.getElementById("num1").value);
+
+  let num2 = parseFloat(document.getElementById("num2").value);
+
+  let op = document.getElementById("operation").value;
+
+  let res = 0;
+
+  if (isNaN(num1) || isNaN(num2)) {
+
+    document.getElementById("result").innerText = "Please enter valid numbers!";
+
+    return;
+
+  }
+
+  switch (op) {
+
+    case "add": res = num1 + num2; break;
+
+    case "sub": res = num1 - num2; break;
+
+    case "mul": res = num1 * num2; break;
+
+    case "div": 
+
+      res = num2 !== 0 ? num1 / num2 : "Cannot divide by zero!";
+
+      break;
+
+  }
+
+  document.getElementById("result").innerText = "Result: " + res;
+
+}
+</script>
+</body>
+</html>
+ 

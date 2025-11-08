@@ -1,0 +1,35 @@
+
+  body {
+
+    font-family: Arial;
+
+    text-align: center;
+
+    margin-top: 50px;
+
+    background-color:  black;
+
+  }
+h1, h2, h3 {
+    color: white;
+  }
+  #result {
+    color: white;
+  }
+  input, select, button {
+
+    margin: 10px;
+
+    padding: 8px;
+
+    font-size: 16px;
+
+  }
+
+  #result {
+
+    font-weight: bold;
+
+    margin-top: 20px;
+
+  }
